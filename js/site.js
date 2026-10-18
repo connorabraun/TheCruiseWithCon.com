@@ -6,7 +6,7 @@
    ========================================================= */
 
 function sortedPosts() {
-  return [...posts].sort((a, b) => new Date(b.date) - new Date(a.date));
+  return chronoPosts().reverse();
 }
 
 function formatDate(dateStr) {
