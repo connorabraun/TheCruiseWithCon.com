@@ -40,9 +40,10 @@ function renderHomeLatest() {
 }
 
 /* ---- The Log: a stacked pile of books, newest on top ---- */
-const BOOK_TONES = ["#5c2430", "#5a3825", "#454f30", "#2f2a22", "#7a5230", "#4a2e1f"];
+const BOOK_TONES = ["#5c2430", "#5a3825", "#454f30"];
 const SPINE_ROTATIONS = [-2, 1.5, -1, 2, -1.5, 1];
-const SLAB_OFFSETS = [-18, 12, -9, 20, -22, 7, -14, 16];
+/* Bottom-to-top: center, left, right, center, center, right, right, left, center, left, left, right */
+const SLAB_OFFSETS = [0, -30, 30, 3, -4, 34, 26, -28, 2, -34, -24, 30];
 
 function chronoPosts() {
   return [...posts].sort((a, b) => new Date(a.date) - new Date(b.date));
@@ -69,7 +70,7 @@ function renderBookStack() {
       ? `N&deg; ${String(numbered.findIndex(p => p.slug === post.slug) + 1).padStart(2, "0")}`
       : "Writing";
     const color = BOOK_TONES[chronoIndex % BOOK_TONES.length];
-    const offset = SLAB_OFFSETS[i % SLAB_OFFSETS.length];
+    const offset = SLAB_OFFSETS[chronoIndex % SLAB_OFFSETS.length];
     const delay = (i * 0.05).toFixed(2);
     const z = newestFirst.length - i;
     return `
