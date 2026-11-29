@@ -95,7 +95,8 @@ function renderBookStack() {
 /* Body items are usually plain paragraph strings. They can also be
    { heading: "..." } for a subsection title, { inlinePhoto: "images/x.jpg" }
    to place one of the post's own photos at that point in the text —
-   consecutive inlinePhoto items group into one row — { list: ["...", "..."] }
+   consecutive inlinePhoto items group into one row (add alone: true to
+   keep a photo in its own full-width block) — { list: ["...", "..."] }
    for a bulleted list, or { quote: "...", reference: "..." } for a
    chapter-opening-style epigraph (e.g. a scripture verse). */
 function renderBodyBlocks(body, photosBySrc) {
@@ -124,9 +125,12 @@ function renderBodyBlocks(body, photosBySrc) {
     } else if (item && item.inlinePhoto) {
       const group = [];
       while (i < body.length && body[i] && body[i].inlinePhoto) {
+        if (body[i].alone && group.length) break;
         const photo = photosBySrc[body[i].inlinePhoto];
         if (photo) group.push(photo);
+        const soloPhoto = body[i].alone;
         i++;
+        if (soloPhoto) break;
       }
       if (group.length) {
         const rowClass = group.length > 1 ? " body-photo-row" : "";

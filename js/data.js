@@ -293,6 +293,9 @@ const posts = [
       { heading: "Community" },
       "On Wednesday the 14th, I was packing my bag to leave the HOPE Center for the day at about 5:30 p.m. when we got a call letting us know that the first container with the bunk beds would arrive at 7:30 p.m. We immediately sent out a ship-wide message for help, and within 90 minutes we had 35 people on the dock, many still in uniform, just leaving their shift. I have been excited about the HOPE Center and its mission because of how it impacts my day-to-day. What I did not know until these past few weeks is how much the other crew members care about it. For those who work on the ship each day, I think it symbolizes and validates their work. When you are on the ship in the living quarters and in the sterile wards, it is very easy to forget that you are in Africa at times. Only some see the patients, so there is some dissonance. The HOPE Center seems to be the place where our crew can move into the locals' world. It's truly a place of hope for those who have not yet received surgery, and a place of celebration for those who have returned healed. Therefore, as it has been built, people are eagerly awaiting their opportunity to see it and be a part of it. I sensed this as people asked me many questions during the move, but it was fully realized when amazing passion and energy were conjured in a very short amount of time. It was simultaneously a worship party and a competition among the most helpful people you have ever met, to see who could carry and build the most beds.",
       "I remember seeing the head chef and an engineer sliding mattresses out of the truck, while nurses, officers, and the supply and maintenance guys carried them in groups of two and four. Upstairs, the counselor, the hairstylist, a barista, a dietician, teachers, a dentist, workers from People & Culture, and Reception were building beds. It was love in action as everyone worked as fast as they could to get the truck unloaded and the bunks built by 9:30pm, so our guests who had been sleeping on the floor could finally have a bed. We unloaded all the boxes into the upstairs dorms and built 30 bunks in under two hours. It was really something I have never seen before, and our team felt incredibly supported.",
+      { inlinePhoto: "images/bunks-unloading.jpg" },
+      { inlinePhoto: "images/bunks-upstairs.jpg" },
+      { inlinePhoto: "images/bunks-crew.jpg" },
       "In the midst of all of that, a patient was walking down the stairs as I was quickly carrying a heavy box above my head. She had the most severe maxillofacial tumor I had seen yet. The only way I can describe that condition is the large mass on and in her face made it so that her mouth was not inside of her lips, but on the outside. I haven't learned how to process a situation like that yet. When you are working, especially when it's chaotic, fast, and high stress, you completely have to shut off your emotional side of things to stay focused, but every once in a while you make eye contact with a patient who has a condition you can't even imagine existing, like this one, and it completely pulls you out of focus.",
       "The following day, we had a redo of the unpacking party, and we were able to rally another group of the same size, but all different people, to come and finish the job. I think it would be safe to say that over 20% of the crew came on short notice to help us those nights. After we finished moving the rest of the bunk beds, sending the crew home in our ambulances, and locking up the facility, Gerhard and I walked to the car after our second 14-hour day in a row. We came out to an annoyed semi-truck driver who wanted his papers signed so he could leave. I realized I'd put them in the pocket of my scrub pants, which were drenched in sweat (thankfully, sweating through one's clothes was a common experience here, not just for me), and I pulled out a soggy piece of paper that ripped as I signed it. We watched as he got in his truck and tried to turn it on without success, because of a dead battery. Thankfully, we have 24/7 day crew and security, so we were able to have them take him to get a new battery and make sure he didn't cause any trouble. As we were leaving, shaking his head, Gerhard said, “That truck better not still be there when we get back in the morning.” To which I replied, “I'm expecting there will be two.” We laughed all the way home about that. With the amount of silly things that happen here, and how tired and helpless we can be at times, laughter is often the best medicine.",
       { heading: "Humility" },
@@ -311,6 +314,74 @@ const posts = [
     closing: [
       "If you are inclined to pray:"
     ],
-    photos: []
+    photos: [
+      { src: "images/bunks-unloading.jpg", caption: "Unloading the bunks from the container on the truck." },
+      { src: "images/bunks-upstairs.jpg", caption: "One of hundreds of bunk boxes headed upstairs." },
+      { src: "images/bunks-crew.jpg", caption: "Some of the crew who showed up to help that night." }
+    ]
+  },
+  {
+    slug: "a-second-season",
+    title: "A Second Season",
+    date: "2026-11-29",
+    excerpt: "Since I last posted, the days have been long and full, but the weeks fly by. The HOPE Center Grand Opening, a water shortage, and settling into a new season of life on board.",
+    body: [
+      "Since I last posted, the days have been long and full, but the weeks fly by. There is never a dull moment at the HOPE Center, which makes things hard at times, but I really enjoy what I do and am excited to begin work each day.",
+      "The day after my previous post, we had our HOPE Center Grand Opening. This was a nice event that included all of the patients and caregivers, our day crew, and about half of the ship. We gave tours, our chaplains sang and preached, and Gerhard and some local authorities dedicated the facility with a ribbon cutting.",
+      { inlinePhoto: "images/grand-opening-ribbon.jpg" },
+      { inlinePhoto: "images/grand-opening-officials.jpg" },
+      { inlinePhoto: "images/grand-opening-team.jpg" },
+      "Since then, there have still been many parts of what we do that were not fully operational, but that has made each week fulfilling and full of small wins. At times it is hard to notice the improvements, but if I look back at how far we have come, our current state looks pretty good. Six weeks removed from that day, we are finally just about settled. There are still countless things that we would like to improve and make better, but the initial setup phase is behind us.",
+      "Our biggest issue so far has been water supply. The dry season has begun, so for the duration of our time here we will be dealing with a water shortage. We have tanks that hold about 70k liters of water, but we can rarely fill them because of how much we use and how unreliable the supply coming through the pipes is. A significant amount of my time has been spent trying to mitigate these issues and work with local suppliers to get water delivered in large quantities. In the last few weeks, we have made an agreement with the mayor of Tema and the local fire department for weekly deliveries of 40k liters, which will solve many of our issues.",
+      "I just completed a six-week Management Development Course, which was a good opportunity to work alongside others to address our struggles as we step into leadership positions. I also completed performance reviews for 20 of our day crew, which was a first for me, and I have enjoyed the opportunity to grow as a leader and learn how to handle such tasks. The cultural differences are significant at times, which really allows me to work through what I am communicating and how to do so effectively. Another great opportunity I have had is meeting with the corporate side of Mercy Ships in Texas regarding developments they are making to the information systems that we use. A large portion of the HOPE Center's work is done through Excel, and I have been enjoying explaining the essential components of what we do and how we can reduce friction for our day-to-day operations. I am grateful for how much Mercy Ships is investing in my development as a professional, and I feel as if I have already grown a lot in my three months.",
+      "A new season of life on board has begun as the initial short-term volunteers are leaving. The majority of people my age only come for two to three months, so unfortunately I have had to say goodbye to some really close friends. I have longer-term friends as well, but it has definitely been an adjustment period to settle into what life will be like here for another seven months. The good thing is that through this phase I have not questioned what I am doing, and I am fulfilled by the mission. I have plenty of community and still make new friends as others come and go. I have just been more wary of how much energy I can afford to give to people who come and go quickly.",
+      "There are lots of fun things to do in the community. There was a fall festival where all the kids (around 25) got to show off their homemade Halloween costumes, a crew vs. day crew soccer match, a well-done theater performance of the story of Mordecai, and a nice Thanksgiving celebration. I have been slacking on working out, but sometimes after work I go to the top deck and shoot some hoops alone at night. A bigger challenge is finding time alone. There are something like 30+ weekly community events that you can be a part of. Saying no and finding time to rest alone is a coveted skill on the ship.",
+      { inlinePhoto: "images/soccer-crew-vs-day-crew.jpg" },
+      { inlinePhoto: "images/thanksgiving-glm.jpg" },
+      { inlinePhoto: "images/basketball-deck.jpg", alone: true },
+      { inlinePhoto: "images/glm-full-moon.jpg", alone: true },
+      "This second season of sorts has brought a change in my conception of daily life and what I am doing here. The initial novelty of the situation has worn off, but I am settling into the grind nicely. The first two months were marked by adventure, life experience, travel, socializing, and helping where I can, and that is a beautiful thing. However, that mindset cannot be sustained for the year. The mission requires too much energy for that, so I have had to find some rhythm in work and rest. The thing I am grateful for is that my work is suited to me in a way that makes this change of pace not boring, frustrating, or disillusioning. It is hard and I am tired at times, but I stay close to my “why” and never feel resentment toward my calling here or the lack of salary. This is an incredible blessing, as I can imagine it could go much differently. So life is changing, but I am happy, healthy, and giving my best each day that I can."
+    ],
+    prayerRequests: [],
+    photos: [
+      { src: "images/grand-opening-ribbon.jpg", caption: "Gerhard and local authorities cutting the ribbon to dedicate the HOPE Center." },
+      { src: "images/grand-opening-officials.jpg", caption: "Ghanaian officials and guests at the Grand Opening." },
+      { src: "images/grand-opening-team.jpg", caption: "Gerhard, JR, and me at the Grand Opening." },
+      { src: "images/soccer-crew-vs-day-crew.jpg", caption: "The crew vs. day crew soccer match." },
+      { src: "images/thanksgiving-glm.jpg", caption: "Thanksgiving treats on the GLM." },
+      { src: "images/basketball-deck.jpg", caption: "The top deck basketball court at night, where I shoot hoops alone." },
+      { src: "images/glm-full-moon.jpg", caption: "The Global Mercy under the full moon." }
+    ]
+  },
+  {
+    slug: "salama",
+    title: "Salama",
+    date: "2026-11-29",
+    excerpt: "Salama, from the M/V Africa Mercy in Toamasina, Madagascar. I will be here for three weeks before I return to the Global Mercy in Ghana.",
+    body: [
+      "Salama, from the M/V Africa Mercy (AFM) in Toamasina, Madagascar. I am just as surprised as you (not quite, but only because I had two weeks' notice) to be posting from here. I will be here for the coming three weeks before I return to the Global Mercy in Ghana.",
+      { inlinePhoto: "images/afm.jpg", alone: true },
+      "The AFM is 40 years older than the Global Mercy (GLM), and instead of being custom-made as a hospital ship, it was converted from a rail ferry in 2007. It has been a pivotal step in Mercy Ships history and is in the last year of its life before it is scrapped and replaced by the Africa Mercy 2, which will be an exact replica of the GLM. The ship is much humbler and smaller than its successor, and apparently has a much different community feel that reflects this. I see it as a great privilege to get to spend time here and get a taste of what life was like on the older ships that have made Mercy Ships what it is over the past 50 years.",
+      { inlinePhoto: "images/afm-next-to-glm.jpg", alone: true },
+      "The AFM is somewhat of a parallel universe to the GLM. It has the same mission and positions. It's just in a different location, on a different timeline. She is finishing her third and final field service in Madagascar this month, before some maintenance and heading to Togo (Ghana's neighbor). The final month of the field service is primarily packing things up and setting up the next group of people for success.",
+      "I was asked to come here because someone at the HOPE Center had to leave suddenly for family health, so they could use an extra set of hands. In exchange, I will get to learn and take notes on packing up, as documentation is a major focus, as I have previously mentioned, as well as how to lead the Packup for the HOPE Center in Ghana in June 2027.",
+      "Coming here is also special for me, because I was originally supposed to come here for the year when I first applied. There was a time in that process when I almost slipped through the cracks and was being asked to work in positions that were not within the realm of what I feel called to do. Hannah, the HOPE Center manager here, found my resume and quickly took action to expedite the process and find a way for me to be in a position that uses my skillset. It was nearly finalized when someone on the ship vetoed me coming for the year because of issues that pertain to the low ceilings of the ship and the plausibility of living in those conditions for a year. That was a bummer for Hannah and me, but ultimately led to me getting my foot in the door with the GLM. So to be here, to meet Hannah, and to help her is something I feel I owe her because of how she changed things for me. Another one of the many things that have happened that feel divinely orchestrated.",
+      { inlinePhoto: "images/afm-me.jpg", alone: true },
+      "It has been a difficult two weeks getting things set up in Ghana so that I could leave without hurting my team, it has been an exhausting 48 hours of travel to get here, and I will be very busy adapting to a new place and working hard to put this entire operation into containers to be shipped off. Therefore, I will need to prioritize rest, while trying my best to enjoy the immense privilege of seeing this beautiful country and the end of three incredible years of service to these people. All things being considered, I am very happy to be here and am inspired and grateful for the continued opportunity that God has provided since I came to Africa."
+    ],
+    prayerRequests: [
+      "For my new team, and for my energy and health to be sustained in tiring conditions.",
+      "For the AFM HOPE Center to finish its work well.",
+      "For the learning process to be fruitful.",
+      "For me to have time to enjoy Madagascar and a new community."
+    ],
+    closing: [
+      "If you are inclined to pray:"
+    ],
+    photos: [
+      { src: "images/afm.jpg", caption: "The Africa Mercy (AFM)." },
+      { src: "images/afm-next-to-glm.jpg", caption: "The AFM next to the Global Mercy." },
+      { src: "images/afm-me.jpg", caption: "Me in front of the Africa Mercy." }
+    ]
   }
 ];
