@@ -40,10 +40,10 @@ function renderHomeLatest() {
 }
 
 /* ---- The Log: a stacked pile of books, newest on top ---- */
-const BOOK_TONES = ["#5c2430", "#5a3825", "#454f30", "#233757", "#4b2c45", "#2f4a52"];
+const BOOK_TONES = ["#4e2229", "#4a3526", "#2f3d31", "#38424f", "#5e4b2b", "#54463c"];
 const SPINE_ROTATIONS = [-2, 1.5, -1, 2, -1.5, 1];
-/* Bottom-to-top: center, left, right, center, center, right, right, left, center, left, left, right */
-const SLAB_OFFSETS = [0, -14, 14, 0, 0, 14, 14, -14, 0, -14, -14, 14];
+/* Bottom-to-top: center, left, center, right, repeating */
+const SLAB_OFFSETS = [0, -16, 0, 16];
 
 function chronoPosts() {
   return [...posts].sort((a, b) => new Date(a.date) - new Date(b.date));
